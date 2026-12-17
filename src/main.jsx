@@ -18,7 +18,7 @@ const dishes = [
   {
     id: 3, name: "Royal Dum Biryani", category: "Mains", price: 429, tag: "Signature",
     description: "Aromatic basmati, slow-cooked spices, saffron.",
-    image: "https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=900&q=85"
+    image: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85"
   },
   {
     id: 4, name: "Butter Chicken", category: "Mains", price: 469, tag: "Classic",
@@ -28,7 +28,7 @@ const dishes = [
   {
     id: 5, name: "Saffron Kulfi", category: "Desserts", price: 199, tag: "House-made",
     description: "Pistachio, saffron, slow-reduced milk.",
-    image: "https://images.unsplash.com/photo-1501446529957-6226bd447c46?auto=format&fit=crop&w=900&q=85"
+    image: "https://images.pexels.com/photos/29699512/pexels-photo-29699512.jpeg?auto=compress&cs=tinysrgb&w=900"
   },
   {
     id: 6, name: "Rose & Cardamom Panna Cotta", category: "Desserts", price: 229, tag: "New",
